@@ -1,0 +1,15 @@
+{
+ "doba": "2027-01-01",
+ "zapisano": "2027-01-02T00:41:55+01:00",
+ "pliki": [
+  "gen_2027-01-01.json",
+  "rb_2027-01-01.json",
+  "rce_2027-01-01.json",
+  "redoze_2027-01-01.json",
+  "wlk_2027-01-01.json",
+  "zdarzenia_2027-01-01_stan_0041.json",
+  "nbp.json",
+  "status.json",
+  "statystyki_dzienne.json"
+ ]
+}
